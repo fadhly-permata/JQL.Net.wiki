@@ -1,5 +1,3 @@
-# 🚀 First Implementation
-
 Ready to write your very first query with **JQL.Net**? It's as easy as ordering pizza! 🍕 Whether you're a C# wizard, a VB.NET veteran, or an F# enthusiast, we've got a seat for you at the table. 🌟
 
 JQL.Net supports two main ways to execute your queries. Let's check them out!
