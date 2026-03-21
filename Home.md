@@ -18,8 +18,8 @@ Based on the brilliant architecture designed by **Fadhly Permata**, this library
 ### 🛠️ Ready to Dive In?
 Don't let complex JSON data intimidate you anymore. Let's get you set up and writing your first query in just a few minutes!
 
-* 📦 **[[Installation Guide]]** — *Grab the package via NuGet and let's go!*
-* 🚀 **[[First Implementation]]** — *Check out full code examples in C#, VB.NET, and F# featuring **Fadhly Permata**!*
+* **[[📦 Installation Guide]]** — *Grab the package via NuGet and let's go!*
+* **[[🚀 First Implementation]]** — *Check out full code examples in C#, VB.NET, and F# featuring **Fadhly Permata**!*
 
 ---
 
