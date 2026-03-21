@@ -6,7 +6,7 @@ Hello there! Welcome to the official headquarters of **JQL.Net**. If you've ever
 **JQL.Net** is a lightweight, SQL-inspired engine built specifically for querying, joining, and aggregating JSON data directly within the .NET ecosystem. This library gives you the flexibility of SQL syntax without the heavy overhead of a real database. It's fast, it's light, and it's designed to make a developer's life a whole lot easier! 🍃
 
 ### 🏗️ How it Works
-Based on the brilliant architecture designed by **Fadhly Permata**, this library works through two cool approaches that you can pick based on your project's needs:
+Based on a brilliant and optimized architecture, this library operates through two streamlined approaches to fit your project's workflow:
 
 * **The Object-Oriented Way**: You can define your query using the ```JsonQueryRequest``` object by setting properties like ```Select```, ```From```, ```Where```, and more in a structured, type-safe way.
 * **The SQL String Way**: Prefer the classic vibe? Just write a full SQL string (like ```SELECT ... FROM ...```) and use the powerful ```.Parse()``` feature to execute it instantly.
