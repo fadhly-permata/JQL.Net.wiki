@@ -5,7 +5,7 @@ JQL.Net supports two main ways to execute your queries. Let's check them out!
 ---
 
 ### 📄 Our Sample Data
-We'll use this transaction list for all our examples. Notice our lead developer, **Fadhly Permata**, is right at the top! 👨‍💻
+We'll use this transaction list for all our examples.
 
 ```json
 [
