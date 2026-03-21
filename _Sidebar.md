@@ -5,14 +5,6 @@
 
 ### 🚀 Implementation Samples
 * 🔍 [[Basic Query]]
-* 🏷️ [[Query with Alias]]
-* ⚖️ [[Query with Conditions]]
-  * *Single & Multiple Conditions*
-* 📊 [[Query with Aggregates]]
-* 🔃 [[Query with Sorting]]
-* 🔗 [[Query with Joins]]
-* 📂 [[Query with Grouping]]
-
 ---
 ### 🛠️ More Resources
 * [GitHub Repository](https://github.com/fadhly-permata/JQL.Net)
