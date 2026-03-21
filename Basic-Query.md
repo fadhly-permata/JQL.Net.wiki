@@ -56,7 +56,7 @@ SELECT * FROM $.Members
 #### 3. Selecting Specific Fields
 Keep it clean! Just get the names and roles.
 ```sql
-SELECT $.Members.FullName, $.Members.Role FROM $.Members
+SELECT m.FullName, m.Role FROM $.Members AS m
 ```
 **Expected Output:**
 ```json
@@ -70,7 +70,7 @@ SELECT $.Members.FullName, $.Members.Role FROM $.Members
 #### 4. Using Aliases (Make it Pretty)
 Rename your fields on the fly for better reporting! ✨
 ```sql
-SELECT $.Members.FullName AS NamaKaryawan, $.Members.Salary AS Gaji FROM $.Members
+SELECT m.FullName AS NamaKaryawan, m.Salary AS Gaji FROM $.Members AS m
 ```
 **Expected Output:**
 ```json
@@ -84,7 +84,7 @@ SELECT $.Members.FullName AS NamaKaryawan, $.Members.Salary AS Gaji FROM $.Membe
 #### 5. Simple Filtering (WHERE)
 Let's filter members based on their salary.
 ```sql
-SELECT $.Members.FullName FROM $.Members WHERE $.Members.Salary > 7000
+SELECT m.FullName FROM $.Members AS m WHERE m.Salary > 7000
 ```
 **Expected Output:**
 ```json
@@ -98,7 +98,7 @@ SELECT $.Members.FullName FROM $.Members WHERE $.Members.Salary > 7000
 #### 6. Filtering with Multiple Conditions (AND)
 Find active members within a specific department.
 ```sql
-SELECT * FROM $.Members WHERE $.Members.Department == 'Core Engine' AND $.Members.Active == true
+SELECT m.* FROM $.Members AS m WHERE m.Department == 'Core Engine' AND m.Active == true
 ```
 **Expected Output:**
 ```json
@@ -111,7 +111,7 @@ SELECT * FROM $.Members WHERE $.Members.Department == 'Core Engine' AND $.Member
 #### 7. Complex Logic (OR + Grouping)
 Filtering by multiple roles in one go.
 ```sql
-SELECT $.Members.FullName FROM $.Members WHERE $.Members.Role == 'Lead Architect' OR $.Members.Role == 'DevOps Engineer'
+SELECT m.FullName FROM $.Members AS m WHERE m.Role == 'Lead Architect' OR m.Role == 'DevOps Engineer'
 ```
 **Expected Output:**
 ```json
@@ -124,7 +124,7 @@ SELECT $.Members.FullName FROM $.Members WHERE $.Members.Role == 'Lead Architect
 #### 8. Basic Sorting (ORDER BY)
 Sort the team by their full names alphabetically.
 ```sql
-SELECT $.Members.FullName FROM $.Members ORDER BY $.Members.FullName ASC
+SELECT m.FullName FROM $.Members AS m ORDER BY m.FullName ASC
 ```
 **Expected Output:**
 ```json
@@ -140,7 +140,7 @@ SELECT $.Members.FullName FROM $.Members ORDER BY $.Members.FullName ASC
 #### 9. Descending Sort by Salary
 Who has the highest salary in the list? 💸
 ```sql
-SELECT $.Members.FullName, $.Members.Salary FROM $.Members ORDER BY $.Members.Salary DESC
+SELECT m.FullName, m.Salary FROM $.Members AS m ORDER BY m.Salary DESC
 ```
 **Expected Output:**
 ```json
@@ -155,7 +155,7 @@ SELECT $.Members.FullName, $.Members.Salary FROM $.Members ORDER BY $.Members.Sa
 #### 10. Counting Your Data (Aggregate: COUNT)
 How many members are in the collection?
 ```sql
-SELECT COUNT($.Members.Id) AS MemberCount FROM $.Members
+SELECT COUNT(m.Id) AS MemberCount FROM $.Members AS m
 ```
 **Expected Output:**
 ```json
@@ -167,7 +167,7 @@ SELECT COUNT($.Members.Id) AS MemberCount FROM $.Members
 #### 11. Calculating Totals (Aggregate: SUM)
 What is the total monthly salary budget?
 ```sql
-SELECT SUM($.Members.Salary) AS TotalSalary FROM $.Members
+SELECT SUM(m.Salary) AS TotalSalary FROM $.Members AS m
 ```
 **Expected Output:**
 ```json
@@ -179,7 +179,7 @@ SELECT SUM($.Members.Salary) AS TotalSalary FROM $.Members
 #### 12. Finding Averages (Aggregate: AVG)
 What is the average salary across the board?
 ```sql
-SELECT AVG($.Members.Salary) AS AverageSalary FROM $.Members
+SELECT AVG(m.Salary) AS AverageSalary FROM $.Members AS m
 ```
 **Expected Output:**
 ```json
@@ -191,10 +191,10 @@ SELECT AVG($.Members.Salary) AS AverageSalary FROM $.Members
 #### 13. Combined Power: Filter, Sort, and Alias
 The ultimate combo for a professional data extract! 🏆
 ```sql
-SELECT $.Members.FullName AS StaffName, $.Members.Salary AS Pay 
-FROM $.Members 
-WHERE $.Members.Active == true 
-ORDER BY $.Members.Salary DESC
+SELECT m.FullName AS StaffName, m.Salary AS Pay 
+FROM $.Members AS m
+WHERE m.Active == true 
+ORDER BY m.Salary DESC
 ```
 **Expected Output:**
 ```json
