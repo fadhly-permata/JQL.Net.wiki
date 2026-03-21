@@ -1,5 +1,3 @@
-# 📦 Installation Guide
-
 Ready to get **JQL.Net** up and running? It's super simple! You can grab the package and start querying your JSON in just a few seconds. 🚀
 
 ### 🚀 Option 1: Using .NET CLI
