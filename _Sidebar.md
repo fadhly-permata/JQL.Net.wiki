@@ -1,6 +1,6 @@
 ### 📖 Documentation
 * 🏠 [[Home]]
-* 📦 [[Installation Guide]]
+* 📦 [[📦 Installation Guide]]
 
 ### 🚀 Implementation Samples
 * 🔍 [[Query Basic]]
