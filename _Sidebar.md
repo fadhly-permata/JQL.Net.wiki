@@ -1,5 +1,5 @@
 ### 📖 Documentation
-* 🏠 [[Home]]
+* 🏠 [[✨ Welcome to the JQL.Net Wiki! 🚀]]
 * 📦 [[Installation Guide]]
 
 ### 🚀 Implementation Samples
