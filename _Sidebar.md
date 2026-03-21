@@ -4,7 +4,7 @@
 * [[🚀 First Implementation]]
 
 ### 🚀 Implementation Samples
-* 🔍 [[Query Basic]]
+* 🔍 [[Basic Query]]
 * 🏷️ [[Query with Alias]]
 * ⚖️ [[Query with Conditions]]
   * *Single & Multiple Conditions*
