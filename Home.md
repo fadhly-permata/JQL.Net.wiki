@@ -1,3 +1,5 @@
+# ✨ Welcome to the JQL.Net Wiki! 🚀
+
 Hey there! Welcome to the official home of **JQL.Net**. If you've ever looked at a massive blob of JSON and wished you could just query it like a database, you're in the right place!
 
 ### 💡 What is JQL.Net?
