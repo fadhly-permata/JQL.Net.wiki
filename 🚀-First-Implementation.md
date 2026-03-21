@@ -8,12 +8,36 @@ JQL.Net supports two main ways to execute your queries. Let's check them out!
 We'll use this transaction list for all our examples.
 
 ```json
-[
-  { "Id": 1, "CustomerName": "Fadhly Permata", "Category": "Elektronik", "Amount": 5000000 },
-  { "Id": 2, "CustomerName": "Budi Santoso", "Category": "Elektronik", "Amount": 1500000 },
-  { "Id": 3, "CustomerName": "Sari Wijaya", "Category": "Pakaian", "Amount": 200000 },
-  { "Id": 4, "CustomerName": "Andi Pratama", "Category": "Elektronik", "Amount": 3000000 }
-]
+{
+    "Operators":[...],
+    "Stocks":[...],
+    "Transactions":[
+        {
+            "Id": 1,
+            "CustomerName": "Fadhly Permata",
+            "Category": "Elektronik",
+            "Amount": 5000000
+        },
+        {
+            "Id": 2,
+            "CustomerName": "Budi Santoso",
+            "Category": "Elektronik",
+            "Amount": 1500000
+        },
+        {
+            "Id": 3,
+            "CustomerName": "Sari Wijaya",
+            "Category": "Pakaian",
+            "Amount": 200000
+        },
+        {
+            "Id": 4,
+            "CustomerName": "Andi Pratama",
+            "Category": "Elektronik",
+            "Amount": 3000000
+        }
+    ]
+}
 ```
 
 ---
