@@ -1,24 +1,28 @@
-Hey there! Welcome to the official home of **JQL.Net**. If you've ever looked at a massive blob of JSON and wished you could just query it like a database, you're in the right place!
+# ✨ Welcome to the JQL.Net Wiki! 🚀
+
+Hello there! Welcome to the official headquarters of **JQL.Net**. If you've ever stared at a massive, messy JSON object and wished you could query it as easily as writing a SQL command, you are in exactly the right place! JQL.Net is here to bring the power of SQL directly to your .NET JSON objects.
 
 ### 💡 What is JQL.Net?
-**JQL.Net** is a lightweight, SQL-inspired engine designed to query, join, and aggregate JSON data directly within .NET. It gives you the power of SQL-like syntax without the overhead of a full database, making JSON manipulation feel like a breeze! 🍃
+**JQL.Net** is a lightweight, SQL-inspired engine built specifically for querying, joining, and aggregating JSON data directly within the .NET ecosystem. This library gives you the flexibility of SQL syntax without the heavy overhead of a real database. It's fast, it's light, and it's designed to make a developer's life a whole lot easier! 🍃
 
 ### 🏗️ How it Works
-The project is built to be simple yet powerful, using these core components:
+Based on the brilliant architecture designed by **Fadhly Permata**, this library works through two cool approaches that you can pick based on your project's needs:
 
-* **The Engine (`JsonQueryEngine`)**: The powerhouse that processes your JSON and handles the heavy lifting of fetching exactly what you need.
-* **The Request (`JsonQueryRequest`)**: Your control center! You can define `Select`, `From`, `Where`, `Joins`, `GroupBy`, and `OrderBy` just like writing a SQL statement.
-* **The Extensions (`JsonQueryExtensions`)**: Handy tools that let you plug JQL functionality directly into your existing .NET objects with zero friction.
-* **The Safety Net (`JsonQueryException`)**: Custom error handling that tells you exactly what went wrong if a query doesn't go as planned.
+* **The Object-Oriented Way**: You can define your query using the ```JsonQueryRequest``` object by setting properties like ```Select```, ```From```, ```Where```, and more in a structured, type-safe way.
+* **The SQL String Way**: Prefer the classic vibe? Just write a full SQL string (like ```SELECT ... FROM ...```) and use the powerful ```.Parse()``` feature to execute it instantly.
+* **The Brain (```JsonQueryEngine```)**: The main engine that processes your requests and ensures your JSON output is spot on every single time.
+* **Safety First (```JsonQueryException```)**: Solid error handling is built-in to make sure any wonky queries are caught early with clear, helpful messages.
 
 ---
 
 ### 🛠️ Ready to Dive In?
-Don't let your JSON boss you around. Let's get you set up and querying in no time!
+Don't let complex JSON data intimidate you anymore. Let's get you set up and writing your first query in just a few minutes!
 
-* 📦 **[Installation Guide](https://github.com/fadhly-permata/JQL.Net/wiki/Installation)** — *Grab the package and let's go!*
-* 🚀 **[Implementation Examples](https://github.com/fadhly-permata/JQL.Net/wiki/Examples)** — *See JQL.Net in action with real code.*
+* 📦 **[[Installation Guide]]** — *Grab the package via NuGet and let's go!*
+* 🚀 **[[First Implementation]]** — *Check out full code examples in C#, VB.NET, and F# featuring **Fadhly Permata**!*
 
 ---
 
-*Wanna see the full source? Head back to the [Main Repository](https://github.com/fadhly-permata/JQL.Net) and don't forget to drop a ⭐ if JQL.Net made your day easier!*
+*Want to see the full source code? Visit the [Main Repository](https://github.com/fadhly-permata/JQL.Net) and don't forget to drop a ⭐ if **JQL.Net** helps your workflow!*
+
+---
