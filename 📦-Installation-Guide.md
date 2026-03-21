@@ -23,7 +23,7 @@ Install-Package JQL.Net
 Once installed, make sure you see **JQL.Net** listed in your project's dependencies. You're now officially ready to start writing some awesome queries!
 
 Next up, let's see how to actually use it! 
-👉 **Check out [[Query Basic]] to write your first query.**
+👉 **Check out [[🚀 First Implementation]] to write your first query.**
 
 ---
 *Need help? Feel free to [Open an Issue](https://github.com/fadhly-permata/JQL.Net/issues) if something feels wonky!*
