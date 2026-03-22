@@ -47,7 +47,14 @@ Want to see every single member in the array? Say no more! 📦
 ```sql
 SELECT * FROM $.Members
 ```
-**Output:** (Returns the full array of 5 members)
+**Output:** 
+```json
+[
+    { "Id": 101, "FullName": "Fadhly Permata", "Role": "Lead Architect", "Department": "Core Engine", "Salary": 9500, "Active": true },
+    { "Id": 102, "FullName": "Budi Santoso", "Role": "Senior Developer", "Department": "Core Engine", "Salary": 7500, "Active": true },
+    ...
+  ]
+```
 
 #### 3. The Makeover (Aliasing)
 Rename your fields on the fly to make them look pretty! ✨
@@ -107,14 +114,32 @@ Sort those names alphabetically. 🔡
 ```sql
 SELECT FullName FROM $.Members ORDER BY FullName ASC
 ```
-**Output:** (Array sorted from Andi Pratama to Sari Wijaya)
+**Output:** 
+```json
+[
+  { "FullName": "Andi Pratama" },
+  { "FullName": "Budi Santoso" },
+  { "FullName": "Fadhly Permata" },
+  { "FullName": "Rina Gunawan" },
+  { "FullName": "Sari Wijaya" }
+]
+```
 
 #### 8. Show Me the Money! (DESC)
 Sort from highest salary to lowest. 📈
 ```sql
 SELECT FullName, Salary FROM $.Members ORDER BY Salary DESC
 ```
-**Output:** (Starts from Fadhly 9500 down to Rina 5500)
+**Output:** 
+```json
+[
+  { "FullName": "Fadhly Permata", "Salary": 9500 },
+  { "FullName": "Andi Pratama", "Salary": 8000 },
+  { "FullName": "Budi Santoso", "Salary": 7500 },
+  { "FullName": "Sari Wijaya", "Salary": 6000 },
+  { "FullName": "Rina Gunawan", "Salary": 5500 }
+]
+```
 
 #### 10. Quick Math: The Count 🔢
 How many members do we actually have?
@@ -142,6 +167,16 @@ Filtering and sorting working together in perfect harmony!
 SELECT FullName AS Staff, Salary FROM $.Members WHERE Active == true ORDER BY Salary DESC
 ```
 
+**Output:**
+```json
+[
+  { "Staff": "Fadhly Permata", "Salary": 9500 },
+  { "Staff": "Andi Pratama", "Salary": 8000 },
+  { "Staff": "Budi Santoso", "Salary": 7500 },
+  { "Staff": "Rina Gunawan", "Salary": 5500 }
+]
+```
+
 #### 13. Smart Master-Detail (The "Magic" Feature) 🪄
 Mix root data (`$.`) and array data, and JQL.Net will automatically group them for you!
 ```sql
@@ -161,6 +196,18 @@ Group your array under a specific key for super clean outputs!
 SELECT $.Organization, m AS MemberData FROM $.Members AS m
 ```
 
+**Output:**
+```json
+ {
+    "Organization": "Tech Core Global",
+    "MemberData": [
+      { "Id": 101, "FullName": "Fadhly Permata", "Role": "Lead Architect", "Department": "Core Engine", "Salary": 9500, "Active": true },
+      { "Id": 102, "FullName": "Budi Santoso", "Role": "Senior Developer", "Department": "Core Engine", "Salary": 7500, "Active": true },
+      ...
+    ]
+  }
+```
+
 #### 15. The "God Mode" Query 🏆
 Master-Detail + Aliasing + Filtering + Sorting. The whole suite!
 ```sql
@@ -173,16 +220,4 @@ SELECT $.Organization, m.FullName AS Name, m.Salary FROM $.Members AS m WHERE m.
   "Name": ["Fadhly Permata", "Andi Pratama", "Budi Santoso", "Rina Gunawan"],
   "Salary": [9500, 8000, 7500, 5500]
 }
-```
-
----
-
-### 🧭 What's Next?
-
-You've officially mastered the basics! You're now a JSON-querying wizard. 🧙‍♂️ Ready to level up and link multiple JSON sources?
-
-👉 **Jump into [Query with Join] and let's see how JQL.Net handles relationships! 🔗**
-
----
-🌟 **JQL.Net** - Made with ❤️ and way too much ☕ by Fadhly Permata.
 ```
