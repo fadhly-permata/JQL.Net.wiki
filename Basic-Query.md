@@ -42,6 +42,8 @@ SELECT $.Organization, $.Currency FROM $
 }
 ```
 
+---
+
 #### 2. Grab 'Em All!
 Want to see every single member in the array? Say no more! 📦
 ```sql
@@ -55,6 +57,8 @@ SELECT * FROM $.Members
     ...
   ]
 ```
+
+---
 
 #### 3. The Makeover (Aliasing)
 Rename your fields on the fly to make them look pretty! ✨
@@ -70,6 +74,8 @@ SELECT FullName AS Name, Role AS Position FROM $.Members
 ]
 ```
 
+---
+
 #### 4. The Salary Filter (WHERE)
 Who's making the big bucks? 💸
 ```sql
@@ -82,6 +88,8 @@ SELECT FullName, Salary FROM $.Members WHERE Salary > 8000
   { "FullName": "Andi Pratama", "Salary": 8000 }
 ]
 ```
+
+---
 
 #### 5. Double Trouble (AND)
 Filtering with multiple conditions like a pro. 🕵️‍♂️
@@ -96,6 +104,8 @@ SELECT FullName FROM $.Members WHERE Department == 'Core Engine' AND Active == t
 ]
 ```
 
+---
+
 #### 6. Pick Your Choice (OR)
 Need to find members with specific roles? JQL.Net handles it smoothly! 🤝
 ```sql
@@ -108,6 +118,8 @@ SELECT FullName, Role FROM $.Members WHERE Role == 'UI Designer' OR Role == 'QA 
   { "FullName": "Rina Gunawan", "Role": "QA Engineer" }
 ]
 ```
+
+---
 
 #### 7. Order in the Court! (ASC)
 Sort those names alphabetically. 🔡
@@ -125,6 +137,8 @@ SELECT FullName FROM $.Members ORDER BY FullName ASC
 ]
 ```
 
+---
+
 #### 8. Show Me the Money! (DESC)
 Sort from highest salary to lowest. 📈
 ```sql
@@ -141,6 +155,8 @@ SELECT FullName, Salary FROM $.Members ORDER BY Salary DESC
 ]
 ```
 
+---
+
 #### 10. Quick Math: The Count 🔢
 How many members do we actually have?
 ```sql
@@ -151,6 +167,8 @@ SELECT COUNT(Id) AS TotalMember FROM $.Members
 { "TotalMember": 5 }
 ```
 
+---
+
 #### 11. Quick Math: Sum & Average 🧮
 Calculating the budget has never been this fun!
 ```sql
@@ -160,6 +178,8 @@ SELECT SUM(Salary) AS TotalPayout, AVG(Salary) AS AveragePay FROM $.Members
 ```json
 { "TotalPayout": 36500, "AveragePay": 7300 }
 ```
+
+---
 
 #### 12. The Ultimate Combo 🍔
 Filtering and sorting working together in perfect harmony!
@@ -177,6 +197,8 @@ SELECT FullName AS Staff, Salary FROM $.Members WHERE Active == true ORDER BY Sa
 ]
 ```
 
+---
+
 #### 13. Smart Master-Detail (The "Magic" Feature) 🪄
 Mix root data (`$.`) and array data, and JQL.Net will automatically group them for you!
 ```sql
@@ -189,6 +211,8 @@ SELECT $.Organization, FullName FROM $.Members
   "FullName": ["Fadhly Permata", "Budi Santoso", "Sari Wijaya", "Andi Pratama", "Rina Gunawan"]
 }
 ```
+
+---
 
 #### 14. Nested Detail with Aliases 🏷️
 Group your array under a specific key for super clean outputs!
@@ -207,6 +231,8 @@ SELECT $.Organization, m AS MemberData FROM $.Members AS m
     ]
   }
 ```
+
+---
 
 #### 15. The "God Mode" Query 🏆
 Master-Detail + Aliasing + Filtering + Sorting. The whole suite!
